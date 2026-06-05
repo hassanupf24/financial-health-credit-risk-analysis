@@ -1,0 +1,93 @@
+# ==============================================================================
+# Python & Bytecode
+# ==============================================================================
+# Ignore Python compiled byte-code to keep the repository clean
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==============================================================================
+# Virtual Environments
+# ==============================================================================
+# Ignore Python virtual environments containing local dependencies
+venv/
+env/
+.env/
+.venv/
+conda-env/
+pip-wheel-metadata/
+
+# ==============================================================================
+# Jupyter Notebooks & Data Science Tools
+# ==============================================================================
+# Ignore Jupyter checkpoints and temporary IPython files
+.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+
+# ==============================================================================
+# IDEs & Editor Configuration
+# ==============================================================================
+# Ignore Visual Studio Code configuration and workspace files
+.vscode/
+*.code-workspace
+
+# Ignore JetBrains/PyCharm configuration files
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Ignore macOS/Windows system files
+.DS_Store
+Thumbs.db
+
+# ==============================================================================
+# Datasets & Data Files
+# ==============================================================================
+# Ignore large raw datasets, processed data, and databases to avoid bloat
+# and prevent sensitive data exposure
+data/raw/
+data/processed/
+Data/
+*.csv
+*.tsv
+*.dat
+*.db
+*.sqlite
+*.sqlite3
+*.json
+
+# ==============================================================================
+# Machine Learning Model Artifacts
+# ==============================================================================
+# Ignore exported model binaries, weights, and large serialized objects
+models/
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+*.onnx
+
+# ==============================================================================
+# Generated Output, Figures & Reports
+# ==============================================================================
+# Ignore automatically generated figures, plots, and temporary report files
+reports/
+figures/
+plots/
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.html
+
+# ==============================================================================
+# Logs & Temporary Files
+# ==============================================================================
+# Ignore log files and temporary execution artifacts
+logs/
+*.log
+tmp/
+temp/

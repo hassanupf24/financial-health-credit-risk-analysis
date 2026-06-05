@@ -1,0 +1,14 @@
+# Data Manipulation and Analysis
+numpy>=1.24.0          # Numerical computing and arrays
+pandas>=2.0.0          # Data structures and data analysis tools
+
+# Data Visualization
+matplotlib>=3.7.0      # Fundamental plotting library
+seaborn>=0.12.0        # Statistical data visualization based on matplotlib
+plotly>=5.14.0         # Interactive visualizations
+
+# Machine Learning
+scikit-learn>=1.2.0    # Random Forest, Data preprocessing, and Model evaluation
+
+# Interactive Environment
+notebook>=7.0.0        # Jupyter Notebook for exploratory data analysis and modeling
